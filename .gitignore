@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Optional (recommended)
+.env
+.env.local
+.vscode/
+.DS_Store
+*.log
